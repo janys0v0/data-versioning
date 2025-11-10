@@ -1,4 +1,6 @@
 [core]
-    remote = cheese_dataset
+    remote = myremote
 ['remote "cheese_dataset"']
     url = gs://cheese-app-data-versioning/dvc_store
+['remote "myremote"']
+    url = gs://cheese-app-data-versioning-1/dvc-store
